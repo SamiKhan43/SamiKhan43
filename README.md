@@ -94,7 +94,7 @@ I value clear thinking, thoughtful implementation, strong fundamentals, and cont
 
 <div align="center">
 
-<a href="https://github.com/SamiKhan43"><img width="100%" src="assets/github-stats-card.svg" alt="Samiullah's GitHub statistics: repositories, stars, followers, and top languages" /></a>
+<a href="https://github.com/SamiKhan43"><img width="100%" src="assets/github-stats-card.svg" alt="Samiullah's GitHub activity: yearly contributions, commits, pull requests, issues, public repositories, stars, followers, and top languages" /></a>
 
 </div>
 
