@@ -160,7 +160,7 @@ def render(profile: dict, repos: list[dict], user: dict) -> str:
         x += max(76, 34 + len(name) * 7) + 8
 
     metrics = [
-        ("CONTRIBUTIONS", total),
+        ("PUBLIC CONTRIBUTIONS", total),
         ("COMMITS", commits),
         ("PULL REQUESTS", pull_requests),
         ("ISSUES", issues),
