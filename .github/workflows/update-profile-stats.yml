@@ -1,6 +1,10 @@
 name: Update profile stats card
 
 on:
+  push:
+    paths:
+      - "scripts/update_profile_stats.py"
+      - ".github/workflows/update-profile-stats.yml"
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
