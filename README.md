@@ -94,23 +94,11 @@ I value clear thinking, thoughtful implementation, strong fundamentals, and cont
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/SamiKhan43?style=for-the-badge&logo=github&logoColor=e6e6e6&label=Followers&labelColor=151515&color=2a2a2a" alt="Followers" />
-<img src="https://img.shields.io/github/stars/SamiKhan43?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=e6e6e6&label=Stars&labelColor=151515&color=2a2a2a" alt="Stars" />
-
-<br /><br />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SamiKhan43&show_icons=true&rank_icon=github&card_width=495&bg_color=0a0a0a&title_color=ffffff&icon_color=bdbdbd&text_color=d4d4d4&border_color=303030&hide_border=true" alt="Samiullah's GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamiKhan43&layout=compact&langs_count=6&card_width=495&bg_color=0a0a0a&title_color=ffffff&text_color=d4d4d4&border_color=303030&hide_border=true" alt="Top programming languages" />
-
-<br /><br />
-
-<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=SamiKhan43&bg_color=0a0a0a&color=bdbdbd&line=e6e6e6&point=ffffff&area=true&area_color=6e6e6e&hide_border=true&custom_title=Samiullah's%20Contribution%20Graph" alt="GitHub contribution graph" />
+<a href="https://github.com/SamiKhan43"><img width="100%" src="assets/github-stats-card.svg" alt="Samiullah's GitHub statistics: repositories, stars, followers, and top languages" /></a>
 
 </div>
 
 <img width="100%" src="assets/divider-mono.svg" alt="" />
-
-<div align="center">
 
 ## Get in Touch
 

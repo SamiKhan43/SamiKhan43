@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" role="img" aria-labelledby="title desc">
+  <title id="title">Samiullah's GitHub statistics</title>
+  <desc id="desc">Public repository count, stars, followers, and top languages.</desc>
+  <rect x="0.5" y="0.5" width="819" height="219" rx="10" fill="#0a0a0a" stroke="#2a2a2a" />
+  <rect x="0" y="0" width="4" height="220" rx="2" fill="#f0f0f0" />
+  <text x="28" y="38" fill="#ffffff" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="18" font-weight="700">GitHub Overview</text>
+  <text x="792" y="37" fill="#7d7d7d" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="11" text-anchor="end">@SamiKhan43 · UPDATED AUTOMATICALLY</text>
+  <line x1="28" y1="55" x2="792" y2="55" stroke="#2a2a2a" />
+  <g font-family="'Segoe UI',Ubuntu,Arial,sans-serif">
+    <text x="30" y="87" fill="#7d7d7d" font-size="10" font-weight="600" letter-spacing="1.2">PUBLIC REPOSITORIES</text>
+    <text x="30" y="128" fill="#f0f0f0" font-size="32" font-weight="700">27</text>
+    <text x="290" y="87" fill="#7d7d7d" font-size="10" font-weight="600" letter-spacing="1.2">STARS ACROSS PUBLIC REPOS</text>
+    <text x="290" y="128" fill="#f0f0f0" font-size="32" font-weight="700">62</text>
+    <text x="550" y="87" fill="#7d7d7d" font-size="10" font-weight="600" letter-spacing="1.2">FOLLOWERS</text>
+    <text x="550" y="128" fill="#f0f0f0" font-size="32" font-weight="700">—</text>
+  </g>
+  <line x1="28" y1="151" x2="792" y2="151" stroke="#2a2a2a" />
+  <text x="30" y="180" fill="#7d7d7d" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">TOP LANGUAGES</text>
+  <g font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="12" font-weight="600">
+    <rect x="164" y="163" width="100" height="28" rx="6" fill="#151515" stroke="#303030" /><circle cx="180" cy="177" r="4" fill="#3572A5" /><text x="192" y="181" fill="#d4d4d4">Python</text>
+    <rect x="274" y="163" width="92" height="28" rx="6" fill="#151515" stroke="#303030" /><circle cx="290" cy="177" r="4" fill="#e34c26" /><text x="302" y="181" fill="#d4d4d4">HTML</text>
+    <rect x="376" y="163" width="110" height="28" rx="6" fill="#151515" stroke="#303030" /><circle cx="392" cy="177" r="4" fill="#f1e05a" /><text x="404" y="181" fill="#d4d4d4">JavaScript</text>
+  </g>
+  <text x="790" y="207" fill="#555555" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="10" text-anchor="end">Generated with GitHub Actions</text>
+</svg>
