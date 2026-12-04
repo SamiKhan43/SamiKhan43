@@ -100,6 +100,8 @@ I value clear thinking, thoughtful implementation, strong fundamentals, and cont
 
 <img width="100%" src="assets/divider-mono.svg" alt="" />
 
+<div align="center">
+
 ## Get in Touch
 
 I'm open to learning from others, collaborating on meaningful projects, and backend engineering opportunities.
