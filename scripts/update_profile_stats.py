@@ -130,7 +130,7 @@ def render(profile: dict, repos: list[dict], user: dict) -> str:
             count = day["contributionCount"]
             level = 0 if count == 0 else min(4, 1 + (count - 1) // 4)
             x = x_start + week_index * (cell + gap)
-            y = y_start + day_date.weekday() * (cell + gap)
+            y = y_start + ((day_date.weekday() + 1) % 7) * (cell + gap)
             cells.append(
                 f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" '
                 f'rx="2" fill="{colors[level]}">'
