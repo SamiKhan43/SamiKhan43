@@ -5,22 +5,22 @@
 <text x="28" y="38" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#9be9ff" text-anchor="start">Most Used Languages</text>
 <clipPath id="bar"><rect x="28" y="56" width="440" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="28.00" y="56" width="296.57" height="10" fill="#e34c26"/>
-<rect x="324.57" y="56" width="76.55" height="10" fill="#f1e05a"/>
-<rect x="401.12" y="56" width="38.82" height="10" fill="#3572A5"/>
-<rect x="439.95" y="56" width="27.06" height="10" fill="#9b59d0"/>
-<rect x="467.00" y="56" width="0.82" height="10" fill="#336790"/>
+<rect x="28.00" y="56" width="295.64" height="10" fill="#e34c26"/>
+<rect x="323.64" y="56" width="76.31" height="10" fill="#f1e05a"/>
+<rect x="399.95" y="56" width="40.08" height="10" fill="#3572A5"/>
+<rect x="440.03" y="56" width="26.97" height="10" fill="#9b59d0"/>
+<rect x="467.01" y="56" width="0.82" height="10" fill="#336790"/>
 <rect x="467.82" y="56" width="0.18" height="10" fill="#89e051"/>
 </g>
 <circle cx="33" cy="101" r="5" fill="#e34c26"/>
 <text x="46" y="105" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0" text-anchor="start">HTML</text>
-<text x="233" y="105" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="end">67.4%</text>
+<text x="233" y="105" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="end">67.2%</text>
 <circle cx="33" cy="133" r="5" fill="#f1e05a"/>
 <text x="46" y="137" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0" text-anchor="start">JavaScript</text>
-<text x="233" y="137" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="end">17.4%</text>
+<text x="233" y="137" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="end">17.3%</text>
 <circle cx="33" cy="165" r="5" fill="#3572A5"/>
 <text x="46" y="169" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0" text-anchor="start">Python</text>
-<text x="233" y="169" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="end">8.8%</text>
+<text x="233" y="169" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="end">9.1%</text>
 <circle cx="265" cy="101" r="5" fill="#9b59d0"/>
 <text x="278" y="105" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0" text-anchor="start">CSS</text>
 <text x="465" y="105" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="end">6.1%</text>
