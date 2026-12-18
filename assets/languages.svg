@@ -5,10 +5,10 @@
 <text x="28" y="38" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#9be9ff" text-anchor="start">Most Used Languages</text>
 <clipPath id="bar"><rect x="28" y="56" width="440" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="28.00" y="56" width="299.80" height="10" fill="#e34c26"/>
-<rect x="327.80" y="56" width="79.53" height="10" fill="#f1e05a"/>
-<rect x="407.34" y="56" width="30.92" height="10" fill="#9b59d0"/>
-<rect x="438.26" y="56" width="29.02" height="10" fill="#3572A5"/>
+<rect x="28.00" y="56" width="299.58" height="10" fill="#e34c26"/>
+<rect x="327.58" y="56" width="79.80" height="10" fill="#f1e05a"/>
+<rect x="407.38" y="56" width="30.90" height="10" fill="#9b59d0"/>
+<rect x="438.28" y="56" width="29.00" height="10" fill="#3572A5"/>
 <rect x="467.28" y="56" width="0.59" height="10" fill="#336790"/>
 <rect x="467.87" y="56" width="0.13" height="10" fill="#89e051"/>
 </g>
