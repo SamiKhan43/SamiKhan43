@@ -82,6 +82,9 @@ I value clear thinking, thoughtful implementation, strong fundamentals, and cont
 
 <div align="center">
 
+<p><b>Latest project — <a href="https://github.com/SamiKhan43/study-desk">Study Desk</a></b> · <a href="https://samikhan43.github.io/study-desk/">Live demo</a><br />
+A browser-based study portal for Sindh Board Computer Science and Physics students, with chapter notes, practice questions, timed tests, and saved progress.</p>
+
 <a href="https://github.com/SamiKhan43/roadmap-hub"><img width="48%" src="./assets/project-roadmap-hub-mono.svg" alt="Roadmap Hub" /></a>&nbsp;<a href="https://github.com/SamiKhan43/URL-Shortening-Service"><img width="48%" src="./assets/project-url-shortening-service-mono.svg" alt="URL Shortening Service" /></a>
 
 <a href="https://github.com/SamiKhan43/Image-Processing-Application-"><img width="48%" src="./assets/project-image-processing-application-mono.svg" alt="Image Processing API" /></a>&nbsp;<a href="https://github.com/SamiKhan43/Saved-Reels-Visualizer"><img width="48%" src="./assets/project-saved-reels-visualizer-mono.svg" alt="Saved Reels Visualizer" /></a>
